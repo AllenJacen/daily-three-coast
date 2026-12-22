@@ -1,0 +1,2072 @@
+{
+  "retired": [],
+  "words": [
+    {
+      "word": "clarify",
+      "britishIPA": "/ˈklærɪfaɪ/",
+      "partOfSpeech": "v.",
+      "definition": "to make something easier to understand",
+      "meaning": "说清楚，澄清",
+      "examples": [
+        {
+          "english": "Can you clarify what we need to bring on the school trip?",
+          "chinese": "能说清楚春游要带什么吗？"
+        },
+        {
+          "english": "Let me clarify that last step.",
+          "chinese": "我再把最后一步讲清楚。"
+        }
+      ],
+      "collocations": [
+        "clarify a point",
+        "clarify the rules"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "feedback",
+      "britishIPA": "/ˈfiːdbæk/",
+      "partOfSpeech": "n.",
+      "definition": "comments on how well someone did something",
+      "meaning": "反馈，意见",
+      "examples": [
+        {
+          "english": "Could I get some feedback on my essay?",
+          "chinese": "能帮我点评一下作文吗？"
+        },
+        {
+          "english": "I’ll send feedback after class.",
+          "chinese": "课后我会把反馈发给你。"
+        }
+      ],
+      "collocations": [
+        "give feedback",
+        "ask for feedback"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "equation",
+      "britishIPA": "/ɪˈkweɪʒən/",
+      "partOfSpeech": "n.",
+      "definition": "a statement that two expressions are equal",
+      "meaning": "方程，等式",
+      "examples": [
+        {
+          "english": "Who can solve this equation for x?",
+          "chinese": "谁能解出这个方程里的 x？"
+        },
+        {
+          "english": "Write an equation for the total cost.",
+          "chinese": "请列一个表示总费用的方程。"
+        }
+      ],
+      "collocations": [
+        "solve an equation",
+        "linear equation"
+      ],
+      "level": "四六级",
+      "scene": "教学"
+    },
+    {
+      "word": "prioritise",
+      "britishIPA": "/praɪˈɒrətaɪz/",
+      "partOfSpeech": "v.",
+      "definition": "to deal with the most important things first",
+      "meaning": "优先处理，排定先后",
+      "examples": [
+        {
+          "english": "Let’s prioritise the questions you got wrong.",
+          "chinese": "我们先看你做错的题。"
+        },
+        {
+          "english": "I prioritise sleep over late-night revision.",
+          "chinese": "比起熬夜复习，我更看重睡眠。"
+        }
+      ],
+      "collocations": [
+        "prioritise tasks",
+        "prioritise safety"
+      ],
+      "level": "雅思 6–7",
+      "scene": "职场"
+    },
+    {
+      "word": "deadline",
+      "britishIPA": "/ˈdedlaɪn/",
+      "partOfSpeech": "n.",
+      "definition": "the latest time to finish something",
+      "meaning": "截止时间",
+      "examples": [
+        {
+          "english": "Can we move the homework deadline to Friday?",
+          "chinese": "作业能推迟到周五交吗？"
+        },
+        {
+          "english": "The deadline for joining the school trip is noon.",
+          "chinese": "春游报名中午截止。"
+        }
+      ],
+      "collocations": [
+        "meet a deadline",
+        "extend a deadline"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "demonstrate",
+      "britishIPA": "/ˈdemənstreɪt/",
+      "partOfSpeech": "v.",
+      "definition": "to show someone how to do something",
+      "meaning": "演示，示范",
+      "examples": [
+        {
+          "english": "I’ll demonstrate on the whiteboard.",
+          "chinese": "我在白板上演示一下。"
+        },
+        {
+          "english": "Can you demonstrate your method?",
+          "chinese": "你能给大家演示一下你的做法吗？"
+        }
+      ],
+      "collocations": [
+        "demonstrate a skill",
+        "demonstrate how"
+      ],
+      "level": "四六级",
+      "scene": "教学"
+    },
+    {
+      "word": "coordinate",
+      "britishIPA": "/kəʊˈɔːdɪneɪt/",
+      "partOfSpeech": "v.",
+      "definition": "to organise people or tasks so they work together",
+      "meaning": "协调，统筹",
+      "examples": [
+        {
+          "english": "I’ll coordinate with the other teachers.",
+          "chinese": "我来和其他老师协调。"
+        },
+        {
+          "english": "Can you coordinate the school play rehearsals?",
+          "chinese": "你能协调一下校园剧的排练吗？"
+        }
+      ],
+      "collocations": [
+        "coordinate with",
+        "coordinate schedules"
+      ],
+      "level": "雅思 6–7",
+      "scene": "职场"
+    },
+    {
+      "word": "fraction",
+      "britishIPA": "/ˈfrækʃən/",
+      "partOfSpeech": "n.",
+      "definition": "a number expressed as one integer over another",
+      "meaning": "分数，一部分",
+      "examples": [
+        {
+          "english": "Write 0.5 as a fraction.",
+          "chinese": "把 0.5 写成分数。"
+        },
+        {
+          "english": "What fraction of the pie is left?",
+          "chinese": "还剩下这块饼的几分之几？"
+        }
+      ],
+      "collocations": [
+        "simplify a fraction",
+        "proper fraction"
+      ],
+      "level": "四六级",
+      "scene": "教学"
+    },
+    {
+      "word": "submission",
+      "britishIPA": "/səbˈmɪʃən/",
+      "partOfSpeech": "n.",
+      "definition": "a piece of work handed in for review",
+      "meaning": "提交，提交的作业",
+      "examples": [
+        {
+          "english": "I can’t see your submission yet.",
+          "chinese": "我这边还没看到你交的作业。"
+        },
+        {
+          "english": "Your second submission came through.",
+          "chinese": "你第二次交的那份我收到了。"
+        }
+      ],
+      "collocations": [
+        "late submission",
+        "final submission"
+      ],
+      "level": "雅思 6–7",
+      "scene": "教学"
+    },
+    {
+      "word": "allocate",
+      "britishIPA": "/ˈæləkeɪt/",
+      "partOfSpeech": "v.",
+      "definition": "to set aside time or resources for a purpose",
+      "meaning": "分配，划拨",
+      "examples": [
+        {
+          "english": "Let’s allocate ten minutes for questions.",
+          "chinese": "我们留十分钟答疑吧。"
+        },
+        {
+          "english": "How should we allocate the class funds?",
+          "chinese": "班费该怎么分配？"
+        }
+      ],
+      "collocations": [
+        "allocate time",
+        "allocate resources"
+      ],
+      "level": "雅思 6–7",
+      "scene": "职场"
+    },
+    {
+      "word": "revise",
+      "britishIPA": "/rɪˈvaɪz/",
+      "partOfSpeech": "v.",
+      "definition": "to change something in order to improve it",
+      "meaning": "修改，修订",
+      "examples": [
+        {
+          "english": "I’ll revise the lesson slides before lunch.",
+          "chinese": "午饭前我会修改课件。"
+        },
+        {
+          "english": "Could you revise the opening paragraph?",
+          "chinese": "能把开头那段改一下吗？"
+        }
+      ],
+      "collocations": [
+        "revise a draft",
+        "revise a plan"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "percentage",
+      "britishIPA": "/pəˈsentɪdʒ/",
+      "partOfSpeech": "n.",
+      "definition": "a proportion expressed out of a hundred",
+      "meaning": "百分比",
+      "examples": [
+        {
+          "english": "What percentage of the class voted?",
+          "chinese": "班里有百分之多少的同学投了票？"
+        },
+        {
+          "english": "Turn this fraction into a percentage.",
+          "chinese": "把这个分数化成百分数。"
+        }
+      ],
+      "collocations": [
+        "as a percentage",
+        "percentage change"
+      ],
+      "level": "四六级",
+      "scene": "教学"
+    },
+    {
+      "word": "confirm",
+      "britishIPA": "/kənˈfɜːm/",
+      "partOfSpeech": "v.",
+      "definition": "to say that something is definite or correct",
+      "meaning": "确认，确定",
+      "examples": [
+        {
+          "english": "Can you confirm the time of the parents’ evening?",
+          "chinese": "能确认一下家长会的时间吗？"
+        },
+        {
+          "english": "Please confirm you got the homework sheet.",
+          "chinese": "收到作业单后请回复一下。"
+        }
+      ],
+      "collocations": [
+        "confirm receipt",
+        "confirm a booking"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "misconception",
+      "britishIPA": "/ˌmɪskənˈsepʃən/",
+      "partOfSpeech": "n.",
+      "definition": "a belief that is based on a wrong idea",
+      "meaning": "误解，错误观念",
+      "examples": [
+        {
+          "english": "It’s a common misconception that zero is positive.",
+          "chinese": "很多人误以为零是正数。"
+        },
+        {
+          "english": "Let’s clear up a misconception about zero.",
+          "chinese": "我们来澄清一个关于零的误解。"
+        }
+      ],
+      "collocations": [
+        "a common misconception"
+      ],
+      "level": "雅思 6–7",
+      "scene": "教学"
+    },
+    {
+      "word": "constraint",
+      "britishIPA": "/kənˈstreɪnt/",
+      "partOfSpeech": "n.",
+      "definition": "something that limits what you can do",
+      "meaning": "限制，制约因素",
+      "examples": [
+        {
+          "english": "Time is our biggest constraint in a forty-minute lesson.",
+          "chinese": "一节课只有四十分钟，时间是我们最大的限制。"
+        },
+        {
+          "english": "Space is a constraint in our tiny kitchen.",
+          "chinese": "我们家厨房太小，空间有限。"
+        }
+      ],
+      "collocations": [
+        "time constraint",
+        "budget constraint"
+      ],
+      "level": "雅思 6–7",
+      "scene": "职场"
+    },
+    {
+      "word": "postpone",
+      "britishIPA": "/pəˈspəʊn/",
+      "partOfSpeech": "v.",
+      "definition": "to move an event to a later time",
+      "meaning": "推迟，延期",
+      "examples": [
+        {
+          "english": "Can we postpone dinner until eight?",
+          "chinese": "晚饭能推迟到八点吗？"
+        },
+        {
+          "english": "We had to postpone the trial lesson.",
+          "chinese": "我们只好把试听课推后了。"
+        }
+      ],
+      "collocations": [
+        "postpone a meeting",
+        "postpone until"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "decimal",
+      "britishIPA": "/ˈdesɪməl/",
+      "partOfSpeech": "n.",
+      "definition": "a number written using a decimal point",
+      "meaning": "小数",
+      "examples": [
+        {
+          "english": "Write three quarters as a decimal.",
+          "chinese": "把四分之三写成小数。"
+        },
+        {
+          "english": "Round the answer to one decimal place.",
+          "chinese": "答案四舍五入到小数点后一位。"
+        }
+      ],
+      "collocations": [
+        "decimal point",
+        "decimal place"
+      ],
+      "level": "四六级",
+      "scene": "教学"
+    },
+    {
+      "word": "commute",
+      "britishIPA": "/kəˈmjuːt/",
+      "partOfSpeech": "n.",
+      "definition": "the regular journey between home and work",
+      "meaning": "上下班路程，通勤",
+      "examples": [
+        {
+          "english": "How long is your commute?",
+          "chinese": "你上下班路上得花多久？"
+        },
+        {
+          "english": "I read on my morning commute.",
+          "chinese": "我早上上班路上会看书。"
+        }
+      ],
+      "collocations": [
+        "daily commute",
+        "long commute"
+      ],
+      "level": "四六级",
+      "scene": "生活"
+    },
+    {
+      "word": "outline",
+      "britishIPA": "/ˈaʊtlaɪn/",
+      "partOfSpeech": "v.",
+      "definition": "to give the main points without the details",
+      "meaning": "概述，简要说明",
+      "examples": [
+        {
+          "english": "Could you outline your solution on the board?",
+          "chinese": "能在黑板上写出解题思路吗？"
+        },
+        {
+          "english": "I’ll outline the plot before we read the story.",
+          "chinese": "读故事前，我会先介绍一下情节。"
+        }
+      ],
+      "collocations": [
+        "outline a plan",
+        "outline the steps"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "participate",
+      "britishIPA": "/pɑːˈtɪsɪpeɪt/",
+      "partOfSpeech": "v.",
+      "definition": "to take part in an activity",
+      "meaning": "参与，参加",
+      "examples": [
+        {
+          "english": "You can participate through the chat.",
+          "chinese": "大家可以在聊天区参与。"
+        },
+        {
+          "english": "Did everyone get a chance to participate?",
+          "chinese": "每个人都有机会参与吗？"
+        }
+      ],
+      "collocations": [
+        "participate in",
+        "actively participate"
+      ],
+      "level": "四六级",
+      "scene": "教学"
+    },
+    {
+      "word": "variable",
+      "britishIPA": "/ˈveəriəbəl/",
+      "partOfSpeech": "n.",
+      "definition": "a symbol that can stand for different values",
+      "meaning": "变量",
+      "examples": [
+        {
+          "english": "Which variable stands for time?",
+          "chinese": "哪个变量代表时间？"
+        },
+        {
+          "english": "Let’s use x as our variable.",
+          "chinese": "我们用 x 作变量吧。"
+        }
+      ],
+      "collocations": [
+        "a single variable",
+        "dependent variable"
+      ],
+      "level": "四六级",
+      "scene": "教学"
+    },
+    {
+      "word": "negotiate",
+      "britishIPA": "/nɪˈɡəʊʃieɪt/",
+      "partOfSpeech": "v.",
+      "definition": "to discuss something in order to reach agreement",
+      "meaning": "协商，谈判",
+      "examples": [
+        {
+          "english": "Can we negotiate a lower rent?",
+          "chinese": "我们能商量一下把房租降一点吗？"
+        },
+        {
+          "english": "The children want to negotiate a later bedtime.",
+          "chinese": "孩子们想商量一下能不能晚点睡。"
+        }
+      ],
+      "collocations": [
+        "negotiate a deal",
+        "negotiate terms"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "proposal",
+      "britishIPA": "/prəˈpəʊzəl/",
+      "partOfSpeech": "n.",
+      "definition": "a formal suggestion for others to consider",
+      "meaning": "提案，建议",
+      "examples": [
+        {
+          "english": "We liked your proposal for a class picnic.",
+          "chinese": "我们喜欢你提议的班级野餐活动。"
+        },
+        {
+          "english": "What do you think of Mei’s proposal to start a book club?",
+          "chinese": "小梅提议办个读书会，你觉得怎么样？"
+        }
+      ],
+      "collocations": [
+        "submit a proposal",
+        "draft a proposal"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "assess",
+      "britishIPA": "/əˈses/",
+      "partOfSpeech": "v.",
+      "definition": "to judge the quality or level of something",
+      "meaning": "评估，评价",
+      "examples": [
+        {
+          "english": "How do you assess progress online?",
+          "chinese": "线上课怎么评估学习进度？"
+        },
+        {
+          "english": "I’ll assess your reasoning as well.",
+          "chinese": "我也会看你的推理过程。"
+        }
+      ],
+      "collocations": [
+        "assess progress",
+        "assess a risk"
+      ],
+      "level": "四六级",
+      "scene": "教学"
+    },
+    {
+      "word": "resolve",
+      "britishIPA": "/rɪˈzɒlv/",
+      "partOfSpeech": "v.",
+      "definition": "to find a solution to a problem or disagreement",
+      "meaning": "解决，化解",
+      "examples": [
+        {
+          "english": "Did restarting the tablet resolve the sound issue in class?",
+          "chinese": "重启平板后，上课没声音的问题解决了吗？"
+        },
+        {
+          "english": "Let’s resolve this before the children go to bed.",
+          "chinese": "我们在孩子睡前把这件事解决吧。"
+        }
+      ],
+      "collocations": [
+        "resolve an issue",
+        "resolve a conflict"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "ratio",
+      "britishIPA": "/ˈreɪʃiəʊ/",
+      "partOfSpeech": "n.",
+      "definition": "a comparison of two quantities by division",
+      "meaning": "比，比率",
+      "examples": [
+        {
+          "english": "The ratio of red to blue is two to one.",
+          "chinese": "红色和蓝色的数量比是二比一。"
+        },
+        {
+          "english": "Can you simplify this ratio?",
+          "chinese": "这个比还能化简吗？"
+        }
+      ],
+      "collocations": [
+        "in the ratio of",
+        "aspect ratio"
+      ],
+      "level": "四六级",
+      "scene": "教学"
+    },
+    {
+      "word": "attendance",
+      "britishIPA": "/əˈtendəns/",
+      "partOfSpeech": "n.",
+      "definition": "the record of who is present at a class or event",
+      "meaning": "出勤，出席情况",
+      "examples": [
+        {
+          "english": "Let me take attendance first.",
+          "chinese": "我先点个名。"
+        },
+        {
+          "english": "Her attendance has improved this month.",
+          "chinese": "这个月她的出勤情况好多了。"
+        }
+      ],
+      "collocations": [
+        "take attendance",
+        "attendance record"
+      ],
+      "level": "四六级",
+      "scene": "教学"
+    },
+    {
+      "word": "implement",
+      "britishIPA": "/ˈɪmplɪment/",
+      "partOfSpeech": "v.",
+      "definition": "to put a plan or decision into action",
+      "meaning": "实施，执行",
+      "examples": [
+        {
+          "english": "Can we implement your idea in tomorrow’s lesson?",
+          "chinese": "明天上课能试试你的想法吗？"
+        },
+        {
+          "english": "Our school will implement the new lunch policy in May.",
+          "chinese": "学校五月将实行新的午餐制度。"
+        }
+      ],
+      "collocations": [
+        "implement a plan",
+        "implement changes"
+      ],
+      "level": "雅思 6–7",
+      "scene": "职场"
+    },
+    {
+      "word": "agenda",
+      "britishIPA": "/əˈdʒendə/",
+      "partOfSpeech": "n.",
+      "definition": "a list of things to discuss at a meeting",
+      "meaning": "议程，待议事项",
+      "examples": [
+        {
+          "english": "What’s first on the agenda for the class meeting?",
+          "chinese": "班会第一项议程是什么？"
+        },
+        {
+          "english": "Add the new course to the agenda, please.",
+          "chinese": "请把新课程加到会议议程里。"
+        }
+      ],
+      "collocations": [
+        "on the agenda",
+        "set the agenda"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "perimeter",
+      "britishIPA": "/pəˈrɪmɪtə/",
+      "partOfSpeech": "n.",
+      "definition": "the total distance around a flat shape",
+      "meaning": "周长",
+      "examples": [
+        {
+          "english": "What’s the perimeter of this square?",
+          "chinese": "这个正方形的周长是多少？"
+        },
+        {
+          "english": "Add the side lengths to find the perimeter.",
+          "chinese": "把各边长度加起来就得到周长。"
+        }
+      ],
+      "collocations": [
+        "find the perimeter",
+        "perimeter of a square"
+      ],
+      "level": "雅思 6–7",
+      "scene": "教学"
+    },
+    {
+      "word": "delegate",
+      "britishIPA": "/ˈdelɪɡeɪt/",
+      "partOfSpeech": "v.",
+      "definition": "to give a task to somebody else",
+      "meaning": "委派，交办",
+      "examples": [
+        {
+          "english": "I delegate small chores to the kids.",
+          "chinese": "我把简单的家务分给孩子们做。"
+        },
+        {
+          "english": "I’ll delegate the class newsletter to Ben.",
+          "chinese": "我会把班级通讯交给本负责。"
+        }
+      ],
+      "collocations": [
+        "delegate tasks",
+        "delegate to"
+      ],
+      "level": "雅思 6–7",
+      "scene": "职场"
+    },
+    {
+      "word": "objective",
+      "britishIPA": "/əbˈdʒektɪv/",
+      "partOfSpeech": "n.",
+      "definition": "a result you want to achieve",
+      "meaning": "目标，目的",
+      "examples": [
+        {
+          "english": "What’s our main objective for this lesson?",
+          "chinese": "这节课的主要目标是什么？"
+        },
+        {
+          "english": "Today’s objective is to compare fractions.",
+          "chinese": "今天的目标是比较分数的大小。"
+        }
+      ],
+      "collocations": [
+        "meet an objective",
+        "main objective"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "annotate",
+      "britishIPA": "/ˈænəteɪt/",
+      "partOfSpeech": "v.",
+      "definition": "to add short notes to a text or picture",
+      "meaning": "给……作批注",
+      "examples": [
+        {
+          "english": "Can you annotate the shared screen?",
+          "chinese": "你能在共享屏幕上作批注吗？"
+        },
+        {
+          "english": "I’ll annotate your graph in blue.",
+          "chinese": "我会用蓝色在你的图上加批注。"
+        }
+      ],
+      "collocations": [
+        "annotate a diagram",
+        "annotate a text"
+      ],
+      "level": "雅思 6–7",
+      "scene": "教学"
+    },
+    {
+      "word": "estimate",
+      "britishIPA": "/ˈestɪmeɪt/",
+      "partOfSpeech": "v.",
+      "definition": "to judge a quantity without exact calculation",
+      "meaning": "估算，估计",
+      "examples": [
+        {
+          "english": "Can you estimate the cost of dinner for six?",
+          "chinese": "你能估算一下六个人吃晚饭要花多少钱吗？"
+        },
+        {
+          "english": "Let’s estimate before we calculate.",
+          "chinese": "动笔计算前，咱们先估一估。"
+        }
+      ],
+      "collocations": [
+        "estimate the cost",
+        "roughly estimate"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "parallel",
+      "britishIPA": "/ˈpærəlel/",
+      "partOfSpeech": "adj.",
+      "definition": "always the same distance apart and never meeting",
+      "meaning": "平行的",
+      "examples": [
+        {
+          "english": "Are these two lines parallel?",
+          "chinese": "这两条直线平行吗？"
+        },
+        {
+          "english": "Draw a line parallel to this one.",
+          "chinese": "画一条与这条线平行的直线。"
+        }
+      ],
+      "collocations": [
+        "parallel lines",
+        "parallel to"
+      ],
+      "level": "四六级",
+      "scene": "教学"
+    },
+    {
+      "word": "progress",
+      "britishIPA": "/ˈprəʊɡres/",
+      "partOfSpeech": "n.",
+      "definition": "movement towards a goal",
+      "meaning": "进展，进步",
+      "examples": [
+        {
+          "english": "How much progress have you made with the piano?",
+          "chinese": "你钢琴练得怎么样了？"
+        },
+        {
+          "english": "She’s made real progress with fractions.",
+          "chinese": "她在分数这块确实进步了。"
+        }
+      ],
+      "collocations": [
+        "make progress",
+        "track progress"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "recommend",
+      "britishIPA": "/ˌrekəˈmend/",
+      "partOfSpeech": "v.",
+      "definition": "to suggest that something is a good choice",
+      "meaning": "推荐，建议",
+      "examples": [
+        {
+          "english": "Which book would you recommend for a beginner?",
+          "chinese": "你会给初学者推荐哪本书？"
+        },
+        {
+          "english": "I recommend trying the sample lesson.",
+          "chinese": "我建议先上节试听课。"
+        }
+      ],
+      "collocations": [
+        "highly recommend",
+        "recommend doing"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "reinforce",
+      "britishIPA": "/ˌriːɪnˈfɔːs/",
+      "partOfSpeech": "v.",
+      "definition": "to make an idea or skill stronger",
+      "meaning": "巩固，加强",
+      "examples": [
+        {
+          "english": "This exercise will reinforce the rule.",
+          "chinese": "这道练习能帮你巩固这条规则。"
+        },
+        {
+          "english": "Let’s reinforce that with a quick quiz.",
+          "chinese": "做个小测来巩固一下吧。"
+        }
+      ],
+      "collocations": [
+        "reinforce learning",
+        "reinforce a point"
+      ],
+      "level": "雅思 6–7",
+      "scene": "教学"
+    },
+    {
+      "word": "median",
+      "britishIPA": "/ˈmiːdiən/",
+      "partOfSpeech": "n.",
+      "definition": "the middle value, or the mean of the middle pair, in sorted data",
+      "meaning": "中位数",
+      "examples": [
+        {
+          "english": "Sort the scores to find the median.",
+          "chinese": "先把分数排序，再找中位数。"
+        },
+        {
+          "english": "What’s the median of 2, 5 and 9?",
+          "chinese": "2、5 和 9 的中位数是多少？"
+        }
+      ],
+      "collocations": [
+        "median income",
+        "find the median"
+      ],
+      "level": "雅思 6–7",
+      "scene": "教学"
+    },
+    {
+      "word": "collaborate",
+      "britishIPA": "/kəˈlæbəreɪt/",
+      "partOfSpeech": "v.",
+      "definition": "to work with someone on a shared task",
+      "meaning": "协作，合作",
+      "examples": [
+        {
+          "english": "Shall we collaborate on the lesson plan?",
+          "chinese": "我们一起备这节课怎么样？"
+        },
+        {
+          "english": "We often collaborate with other schools.",
+          "chinese": "我们经常和其他学校合作。"
+        }
+      ],
+      "collocations": [
+        "collaborate with",
+        "collaborate on"
+      ],
+      "level": "雅思 6–7",
+      "scene": "职场"
+    },
+    {
+      "word": "scope",
+      "britishIPA": "/skəʊp/",
+      "partOfSpeech": "n.",
+      "definition": "the range of things a piece of work covers",
+      "meaning": "范围，涉及面",
+      "examples": [
+        {
+          "english": "Let’s agree on the scope of the exam first.",
+          "chinese": "我们先把考试范围定下来。"
+        },
+        {
+          "english": "That’s outside the scope of this course.",
+          "chinese": "那超出了这门课的范围。"
+        }
+      ],
+      "collocations": [
+        "project scope",
+        "within the scope of"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "distraction",
+      "britishIPA": "/dɪˈstrækʃən/",
+      "partOfSpeech": "n.",
+      "definition": "something that takes your attention away",
+      "meaning": "让人分心的事物",
+      "examples": [
+        {
+          "english": "Chat alerts can be a distraction.",
+          "chinese": "聊天提醒容易让人分心。"
+        },
+        {
+          "english": "Was the music a distraction for you?",
+          "chinese": "音乐有没有影响你集中注意力？"
+        }
+      ],
+      "collocations": [
+        "a major distraction",
+        "avoid distraction"
+      ],
+      "level": "四六级",
+      "scene": "教学"
+    },
+    {
+      "word": "acknowledge",
+      "britishIPA": "/əkˈnɒlɪdʒ/",
+      "partOfSpeech": "v.",
+      "definition": "to show you have received or noticed something",
+      "meaning": "确认收到，承认",
+      "examples": [
+        {
+          "english": "Please acknowledge receipt of the school trip form.",
+          "chinese": "收到春游表格后请回复确认。"
+        },
+        {
+          "english": "I should acknowledge my mistake in front of the class.",
+          "chinese": "我应该当着全班的面承认错误。"
+        }
+      ],
+      "collocations": [
+        "acknowledge receipt",
+        "acknowledge a mistake"
+      ],
+      "level": "雅思 6–7",
+      "scene": "职场"
+    },
+    {
+      "word": "simplify",
+      "britishIPA": "/ˈsɪmplɪfaɪ/",
+      "partOfSpeech": "v.",
+      "definition": "to make something less complicated",
+      "meaning": "化简，简化",
+      "examples": [
+        {
+          "english": "Can you simplify this expression?",
+          "chinese": "你能化简这个式子吗？"
+        },
+        {
+          "english": "Let’s simplify both sides first.",
+          "chinese": "我们先把等式两边都化简。"
+        }
+      ],
+      "collocations": [
+        "simplify a fraction",
+        "simplify a process"
+      ],
+      "level": "四六级",
+      "scene": "教学"
+    },
+    {
+      "word": "reservation",
+      "britishIPA": "/ˌrezəˈveɪʃən/",
+      "partOfSpeech": "n.",
+      "definition": "an arrangement to keep a place for someone",
+      "meaning": "预订，预约",
+      "examples": [
+        {
+          "english": "I have a reservation under Chen.",
+          "chinese": "我订过位，姓陈。"
+        },
+        {
+          "english": "Can I change my reservation to seven?",
+          "chinese": "能把预订改到七点吗？"
+        }
+      ],
+      "collocations": [
+        "make a reservation",
+        "cancel a reservation"
+      ],
+      "level": "四六级",
+      "scene": "生活"
+    },
+    {
+      "word": "justify",
+      "britishIPA": "/ˈdʒʌstɪfaɪ/",
+      "partOfSpeech": "v.",
+      "definition": "to give a good reason for a decision or answer",
+      "meaning": "说明……的理由",
+      "examples": [
+        {
+          "english": "How can we justify the extra cost of a school bus?",
+          "chinese": "多花钱租校车，我们该怎么说明理由？"
+        },
+        {
+          "english": "Can you justify your answer?",
+          "chinese": "能说说你为什么这样答吗？"
+        }
+      ],
+      "collocations": [
+        "justify a decision",
+        "justify the cost"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "interrupt",
+      "britishIPA": "/ˌɪntəˈrʌpt/",
+      "partOfSpeech": "v.",
+      "definition": "to stop someone briefly while they are speaking",
+      "meaning": "打断，中断",
+      "examples": [
+        {
+          "english": "Sorry to interrupt. Can I ask a question?",
+          "chinese": "抱歉打断一下，我能问个问题吗？"
+        },
+        {
+          "english": "Please don’t interrupt while Lin is speaking.",
+          "chinese": "小林发言时请不要打断。"
+        }
+      ],
+      "collocations": [
+        "interrupt a call",
+        "interrupt someone"
+      ],
+      "level": "四六级",
+      "scene": "教学"
+    },
+    {
+      "word": "reimburse",
+      "britishIPA": "/ˌriːɪmˈbɜːs/",
+      "partOfSpeech": "v.",
+      "definition": "to pay someone back for money they have spent",
+      "meaning": "报销，偿付",
+      "examples": [
+        {
+          "english": "Can the school reimburse my train fare?",
+          "chinese": "学校能报销我的火车票吗？"
+        },
+        {
+          "english": "We’ll reimburse you for the materials.",
+          "chinese": "材料费我们会报给你。"
+        }
+      ],
+      "collocations": [
+        "reimburse expenses",
+        "reimburse someone"
+      ],
+      "level": "雅思 6–7",
+      "scene": "职场"
+    },
+    {
+      "word": "circulate",
+      "britishIPA": "/ˈsɜːkjəleɪt/",
+      "partOfSpeech": "v.",
+      "definition": "to send information to a group of people",
+      "meaning": "传阅，分发",
+      "examples": [
+        {
+          "english": "I’ll circulate the notes after class.",
+          "chinese": "下课后我会把笔记发给大家。"
+        },
+        {
+          "english": "Please circulate the reading list among parents.",
+          "chinese": "请把书单转发给各位家长。"
+        }
+      ],
+      "collocations": [
+        "circulate a report",
+        "circulate an email"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "negative",
+      "britishIPA": "/ˈneɡətɪv/",
+      "partOfSpeech": "adj.",
+      "definition": "less than zero",
+      "meaning": "负的，小于零的",
+      "examples": [
+        {
+          "english": "Can the result be negative?",
+          "chinese": "结果可能是负数吗？"
+        },
+        {
+          "english": "Mark a negative number on the line.",
+          "chinese": "在数轴上标出一个负数。"
+        }
+      ],
+      "collocations": [
+        "negative number",
+        "negative value"
+      ],
+      "level": "四六级",
+      "scene": "教学"
+    },
+    {
+      "word": "adapt",
+      "britishIPA": "/əˈdæpt/",
+      "partOfSpeech": "v.",
+      "definition": "to change something to suit a new situation",
+      "meaning": "调整，使适应",
+      "examples": [
+        {
+          "english": "How can we adapt this for an online class?",
+          "chinese": "这项活动怎么改成适合线上课的？"
+        },
+        {
+          "english": "I’ll adapt the task for smaller groups.",
+          "chinese": "我会把这个任务改成适合小组做的。"
+        }
+      ],
+      "collocations": [
+        "adapt to",
+        "adapt a lesson"
+      ],
+      "level": "四六级",
+      "scene": "教学"
+    },
+    {
+      "word": "streamline",
+      "britishIPA": "/ˈstriːmlaɪn/",
+      "partOfSpeech": "v.",
+      "definition": "to make a process simpler and faster",
+      "meaning": "精简，提高效率",
+      "examples": [
+        {
+          "english": "How can we streamline school trip sign-ups?",
+          "chinese": "怎么简化春游报名流程？"
+        },
+        {
+          "english": "A checklist would streamline my morning routine.",
+          "chinese": "有张清单，我早上准备起来就省事了。"
+        }
+      ],
+      "collocations": [
+        "streamline a process",
+        "streamline operations"
+      ],
+      "level": "雅思 6–7",
+      "scene": "职场"
+    },
+    {
+      "word": "approval",
+      "britishIPA": "/əˈpruːvəl/",
+      "partOfSpeech": "n.",
+      "definition": "official permission to do something",
+      "meaning": "批准，认可",
+      "examples": [
+        {
+          "english": "Do we need parental approval for the trip?",
+          "chinese": "这次出游需要家长同意吗？"
+        },
+        {
+          "english": "We’re waiting for approval to use the school hall.",
+          "chinese": "我们在等学校批准使用礼堂。"
+        }
+      ],
+      "collocations": [
+        "get approval",
+        "seek approval"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "substitute",
+      "britishIPA": "/ˈsʌbstɪtjuːt/",
+      "partOfSpeech": "v.",
+      "definition": "to put one value or thing in place of another",
+      "meaning": "代入，替换",
+      "examples": [
+        {
+          "english": "Substitute 3 for x in this equation.",
+          "chinese": "把方程里的 x 换成 3。"
+        },
+        {
+          "english": "Which value should we substitute here?",
+          "chinese": "这里该代入哪个值？"
+        }
+      ],
+      "collocations": [
+        "substitute A for B",
+        "substitute a value"
+      ],
+      "level": "四六级",
+      "scene": "教学"
+    },
+    {
+      "word": "address",
+      "britishIPA": "/əˈdres/",
+      "partOfSpeech": "v.",
+      "definition": "to give attention to a problem or concern",
+      "meaning": "处理，应对",
+      "examples": [
+        {
+          "english": "Can we address the problem of late homework first?",
+          "chinese": "能先谈谈迟交作业的问题吗？"
+        },
+        {
+          "english": "I’ll address your concerns at the parents’ evening.",
+          "chinese": "我会在家长会上回应您的疑问。"
+        }
+      ],
+      "collocations": [
+        "address an issue",
+        "address a concern"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "encourage",
+      "britishIPA": "/ɪnˈkʌrɪdʒ/",
+      "partOfSpeech": "v.",
+      "definition": "to give someone confidence to do something",
+      "meaning": "鼓励，促进",
+      "examples": [
+        {
+          "english": "How do you encourage quieter students?",
+          "chinese": "你怎么鼓励不爱发言的学生？"
+        },
+        {
+          "english": "I encourage them to ask for help.",
+          "chinese": "我鼓励他们遇到困难就求助。"
+        }
+      ],
+      "collocations": [
+        "encourage discussion",
+        "encourage participation"
+      ],
+      "level": "四六级",
+      "scene": "教学"
+    },
+    {
+      "word": "discrepancy",
+      "britishIPA": "/dɪˈskrepənsi/",
+      "partOfSpeech": "n.",
+      "definition": "a difference between figures that should match",
+      "meaning": "差异，出入",
+      "examples": [
+        {
+          "english": "I found a discrepancy between the receipt and the price tag.",
+          "chinese": "我发现小票上的价格和价签不符。"
+        },
+        {
+          "english": "Can you explain the discrepancy between these two answers?",
+          "chinese": "能解释一下这两个答案为什么不一致吗？"
+        }
+      ],
+      "collocations": [
+        "a minor discrepancy",
+        "a discrepancy in"
+      ],
+      "level": "雅思 6–7",
+      "scene": "职场"
+    },
+    {
+      "word": "anticipate",
+      "britishIPA": "/ænˈtɪsɪpeɪt/",
+      "partOfSpeech": "v.",
+      "definition": "to expect that something will happen",
+      "meaning": "预料，预见",
+      "examples": [
+        {
+          "english": "Do you anticipate any delays on the way to school?",
+          "chinese": "你预计上学路上会耽搁吗？"
+        },
+        {
+          "english": "We didn’t anticipate so many questions after class.",
+          "chinese": "没想到课后大家会有这么多问题。"
+        }
+      ],
+      "collocations": [
+        "anticipate a problem",
+        "anticipate demand"
+      ],
+      "level": "雅思 6–7",
+      "scene": "职场"
+    },
+    {
+      "word": "symmetry",
+      "britishIPA": "/ˈsɪmətri/",
+      "partOfSpeech": "n.",
+      "definition": "the quality of having matching parts",
+      "meaning": "对称，对称性",
+      "examples": [
+        {
+          "english": "Where’s the line of symmetry?",
+          "chinese": "对称轴在哪里？"
+        },
+        {
+          "english": "Fold the paper to check for symmetry.",
+          "chinese": "把纸对折，看看它是否对称。"
+        }
+      ],
+      "collocations": [
+        "line of symmetry",
+        "rotational symmetry"
+      ],
+      "level": "雅思 6–7",
+      "scene": "教学"
+    },
+    {
+      "word": "prompt",
+      "britishIPA": "/prɒmpt/",
+      "partOfSpeech": "n.",
+      "definition": "a clue that helps someone respond",
+      "meaning": "提示，提示语",
+      "examples": [
+        {
+          "english": "Would you like a prompt?",
+          "chinese": "要不要给你一点提示？"
+        },
+        {
+          "english": "Use the picture as a prompt.",
+          "chinese": "看着这张图想一想。"
+        }
+      ],
+      "collocations": [
+        "a visual prompt",
+        "writing prompt"
+      ],
+      "level": "四六级",
+      "scene": "教学"
+    },
+    {
+      "word": "consolidate",
+      "britishIPA": "/kənˈsɒlɪdeɪt/",
+      "partOfSpeech": "v.",
+      "definition": "to bring separate things together into one",
+      "meaning": "整合，合并",
+      "examples": [
+        {
+          "english": "Can you consolidate the class notes into one file?",
+          "chinese": "你能把课堂笔记合并成一个文件吗？"
+        },
+        {
+          "english": "Let’s consolidate what we learnt with a quiz.",
+          "chinese": "我们做个小测，巩固一下学过的内容。"
+        }
+      ],
+      "collocations": [
+        "consolidate data",
+        "consolidate reports"
+      ],
+      "level": "雅思 6–7",
+      "scene": "职场"
+    },
+    {
+      "word": "milestone",
+      "britishIPA": "/ˈmaɪlstəʊn/",
+      "partOfSpeech": "n.",
+      "definition": "an important stage in a project",
+      "meaning": "里程碑，重要节点",
+      "examples": [
+        {
+          "english": "Reading her first book alone was a milestone.",
+          "chinese": "独立读完第一本书对她来说是个里程碑。"
+        },
+        {
+          "english": "What’s your next milestone in learning English?",
+          "chinese": "你学英语的下一个阶段性目标是什么？"
+        }
+      ],
+      "collocations": [
+        "reach a milestone",
+        "key milestone"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "proportion",
+      "britishIPA": "/prəˈpɔːʃən/",
+      "partOfSpeech": "n.",
+      "definition": "a part of something compared with the whole",
+      "meaning": "比例，占比",
+      "examples": [
+        {
+          "english": "What proportion of the class chose B?",
+          "chinese": "全班有多大比例的人选了 B？"
+        },
+        {
+          "english": "Show that proportion on a pie chart.",
+          "chinese": "请在扇形图上标出这个占比。"
+        }
+      ],
+      "collocations": [
+        "a large proportion",
+        "proportion of"
+      ],
+      "level": "四六级",
+      "scene": "教学"
+    },
+    {
+      "word": "specify",
+      "britishIPA": "/ˈspesɪfaɪ/",
+      "partOfSpeech": "v.",
+      "definition": "to state something clearly and exactly",
+      "meaning": "具体说明，明确指出",
+      "examples": [
+        {
+          "english": "Please specify which question you need help with.",
+          "chinese": "请说清楚你需要哪道题的帮助。"
+        },
+        {
+          "english": "Did the teacher specify a start time for the test?",
+          "chinese": "老师说考试几点开始了吗？"
+        }
+      ],
+      "collocations": [
+        "specify a date",
+        "specify a format"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "evaluate",
+      "britishIPA": "/ɪˈvæljueɪt/",
+      "partOfSpeech": "v.",
+      "definition": "to judge how good or effective something is",
+      "meaning": "评价，评估",
+      "examples": [
+        {
+          "english": "How should we evaluate this lesson?",
+          "chinese": "这节课应该从哪些方面评价？"
+        },
+        {
+          "english": "We’ll evaluate the new method in June.",
+          "chinese": "我们六月会评估新方法的效果。"
+        }
+      ],
+      "collocations": [
+        "evaluate results",
+        "evaluate performance"
+      ],
+      "level": "四六级",
+      "scene": "教学"
+    },
+    {
+      "word": "facilitate",
+      "britishIPA": "/fəˈsɪlɪteɪt/",
+      "partOfSpeech": "v.",
+      "definition": "to make an activity easier to carry out",
+      "meaning": "促进，帮助开展",
+      "examples": [
+        {
+          "english": "Who will facilitate our class discussion?",
+          "chinese": "谁来主持班级讨论？"
+        },
+        {
+          "english": "Pictures can facilitate learning in a language class.",
+          "chinese": "图片能帮助学生在语言课上学习。"
+        }
+      ],
+      "collocations": [
+        "facilitate discussion",
+        "facilitate learning"
+      ],
+      "level": "雅思 6–7",
+      "scene": "职场"
+    },
+    {
+      "word": "summarise",
+      "britishIPA": "/ˈsʌməraɪz/",
+      "partOfSpeech": "v.",
+      "definition": "to give only the main points of something",
+      "meaning": "概括，总结",
+      "examples": [
+        {
+          "english": "Can you summarise today’s lesson in one sentence?",
+          "chinese": "你能用一句话概括今天的课吗？"
+        },
+        {
+          "english": "I’ll summarise the story for anyone who missed class.",
+          "chinese": "我给缺课的同学简单讲一下故事。"
+        }
+      ],
+      "collocations": [
+        "summarise the findings",
+        "summarise a report"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "integer",
+      "britishIPA": "/ˈɪntɪdʒə/",
+      "partOfSpeech": "n.",
+      "definition": "a number with no fractional part, such as −2, 0 or 5",
+      "meaning": "整数",
+      "examples": [
+        {
+          "english": "Is zero an integer?",
+          "chinese": "零是整数吗？"
+        },
+        {
+          "english": "Name an integer between −3 and −1.",
+          "chinese": "说出一个在 −3 和 −1 之间的整数。"
+        }
+      ],
+      "collocations": [
+        "positive integer",
+        "negative integer"
+      ],
+      "level": "雅思 6–7",
+      "scene": "教学"
+    },
+    {
+      "word": "extension",
+      "britishIPA": "/ɪkˈstenʃən/",
+      "partOfSpeech": "n.",
+      "definition": "extra time allowed to finish something",
+      "meaning": "延期，延长的时间",
+      "examples": [
+        {
+          "english": "Can I get an extension on the homework?",
+          "chinese": "我的作业能晚点交吗？"
+        },
+        {
+          "english": "I can give you a two-day extension.",
+          "chinese": "可以多给你两天。"
+        }
+      ],
+      "collocations": [
+        "ask for an extension",
+        "grant an extension"
+      ],
+      "level": "四六级",
+      "scene": "教学"
+    },
+    {
+      "word": "escalate",
+      "britishIPA": "/ˈeskəleɪt/",
+      "partOfSpeech": "v.",
+      "definition": "to refer an issue to someone with more authority",
+      "meaning": "将问题上报，升级处理",
+      "examples": [
+        {
+          "english": "Should we escalate the bullying complaint to the head teacher?",
+          "chinese": "我们应该把这起欺凌投诉上报给校长吗？"
+        },
+        {
+          "english": "I’ll escalate the heating issue to the landlord.",
+          "chinese": "我会向房东反映供暖问题。"
+        }
+      ],
+      "collocations": [
+        "escalate an issue",
+        "escalate a complaint"
+      ],
+      "level": "雅思 6–7",
+      "scene": "职场"
+    },
+    {
+      "word": "tentative",
+      "britishIPA": "/ˈtentətɪv/",
+      "partOfSpeech": "adj.",
+      "definition": "not yet final and likely to change",
+      "meaning": "暂定的，未确定的",
+      "examples": [
+        {
+          "english": "Thursday is a tentative date for our picnic.",
+          "chinese": "我们暂定周四去野餐。"
+        },
+        {
+          "english": "I’ll share a tentative timetable for next term.",
+          "chinese": "我会发一份下学期的初步课表。"
+        }
+      ],
+      "collocations": [
+        "tentative plan",
+        "tentative date"
+      ],
+      "level": "雅思 6–7",
+      "scene": "职场"
+    },
+    {
+      "word": "convenient",
+      "britishIPA": "/kənˈviːniənt/",
+      "partOfSpeech": "adj.",
+      "definition": "easy to use or suitable for your needs",
+      "meaning": "方便的，合适的",
+      "examples": [
+        {
+          "english": "Is six convenient for you?",
+          "chinese": "六点你方便吗？"
+        },
+        {
+          "english": "The new bus stop is really convenient.",
+          "chinese": "新设的公交站真方便。"
+        }
+      ],
+      "collocations": [
+        "a convenient time",
+        "convenient for"
+      ],
+      "level": "四六级",
+      "scene": "生活"
+    },
+    {
+      "word": "monitor",
+      "britishIPA": "/ˈmɒnɪtə/",
+      "partOfSpeech": "v.",
+      "definition": "to check something regularly over time",
+      "meaning": "持续关注，监测",
+      "examples": [
+        {
+          "english": "Who’s going to monitor attendance?",
+          "chinese": "谁来持续跟进出勤情况？"
+        },
+        {
+          "english": "We’ll monitor your reading speed for a week.",
+          "chinese": "我们会记录你一周的阅读速度。"
+        }
+      ],
+      "collocations": [
+        "monitor progress",
+        "monitor changes"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "frequency",
+      "britishIPA": "/ˈfriːkwənsi/",
+      "partOfSpeech": "n.",
+      "definition": "how many times a value occurs in a data set",
+      "meaning": "频数，出现次数",
+      "examples": [
+        {
+          "english": "What’s the frequency of the score 8?",
+          "chinese": "8 分出现了几次？"
+        },
+        {
+          "english": "Record the frequency in this column.",
+          "chinese": "把频数记在这一列里。"
+        }
+      ],
+      "collocations": [
+        "frequency table",
+        "relative frequency"
+      ],
+      "level": "四六级",
+      "scene": "教学"
+    },
+    {
+      "word": "engagement",
+      "britishIPA": "/ɪnˈɡeɪdʒmənt/",
+      "partOfSpeech": "n.",
+      "definition": "the degree of attention and interest people show",
+      "meaning": "参与度，投入程度",
+      "examples": [
+        {
+          "english": "How was student engagement today?",
+          "chinese": "今天学生的课堂参与度怎么样？"
+        },
+        {
+          "english": "Short polls can boost engagement.",
+          "chinese": "简短的投票能提高参与度。"
+        }
+      ],
+      "collocations": [
+        "student engagement",
+        "boost engagement"
+      ],
+      "level": "雅思 6–7",
+      "scene": "教学"
+    },
+    {
+      "word": "feasible",
+      "britishIPA": "/ˈfiːzəbl/",
+      "partOfSpeech": "adj.",
+      "definition": "possible to do with the time and resources available",
+      "meaning": "可行的，办得到的",
+      "examples": [
+        {
+          "english": "Is a school trip on Friday feasible?",
+          "chinese": "周五组织春游可行吗？"
+        },
+        {
+          "english": "That’s feasible if we get another tutor.",
+          "chinese": "再来一位辅导老师就能做到。"
+        }
+      ],
+      "collocations": [
+        "a feasible plan",
+        "technically feasible"
+      ],
+      "level": "雅思 6–7",
+      "scene": "职场"
+    },
+    {
+      "word": "adjustment",
+      "britishIPA": "/əˈdʒʌstmənt/",
+      "partOfSpeech": "n.",
+      "definition": "a small change that makes something work better",
+      "meaning": "调整，小幅改动",
+      "examples": [
+        {
+          "english": "The class timetable needs a small adjustment.",
+          "chinese": "课表需要稍微调整一下。"
+        },
+        {
+          "english": "Did the microphone adjustment fix the echo in class?",
+          "chinese": "调过麦克风后，上课还有回声吗？"
+        }
+      ],
+      "collocations": [
+        "make an adjustment",
+        "minor adjustment"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "denominator",
+      "britishIPA": "/dɪˈnɒmɪneɪtə/",
+      "partOfSpeech": "n.",
+      "definition": "the number below the line in a fraction",
+      "meaning": "分母",
+      "examples": [
+        {
+          "english": "Which number is the denominator?",
+          "chinese": "哪个数是分母？"
+        },
+        {
+          "english": "Why can’t the denominator be zero?",
+          "chinese": "为什么分母不能为零？"
+        }
+      ],
+      "collocations": [
+        "common denominator"
+      ],
+      "level": "雅思 6–7",
+      "scene": "教学"
+    },
+    {
+      "word": "compromise",
+      "britishIPA": "/ˈkɒmprəmaɪz/",
+      "partOfSpeech": "n.",
+      "definition": "an agreement in which both sides give up something",
+      "meaning": "折中方案，妥协",
+      "examples": [
+        {
+          "english": "We found a compromise on bedtime.",
+          "chinese": "关于几点睡觉，我们找到了折中的办法。"
+        },
+        {
+          "english": "Would four be a fair compromise for dinner at Grandma’s?",
+          "chinese": "去奶奶家吃饭，折中定在四点好吗？"
+        }
+      ],
+      "collocations": [
+        "reach a compromise",
+        "a fair compromise"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "alternative",
+      "britishIPA": "/ɔːlˈtɜːnətɪv/",
+      "partOfSpeech": "n.",
+      "definition": "another option you can choose instead",
+      "meaning": "替代办法，另一种选择",
+      "examples": [
+        {
+          "english": "Is there an alternative to the live class?",
+          "chinese": "除了直播课，还有别的选择吗？"
+        },
+        {
+          "english": "A recording is a useful alternative.",
+          "chinese": "看回放也是个好办法。"
+        }
+      ],
+      "collocations": [
+        "a practical alternative",
+        "an alternative to"
+      ],
+      "level": "四六级",
+      "scene": "教学"
+    },
+    {
+      "word": "consensus",
+      "britishIPA": "/kənˈsensəs/",
+      "partOfSpeech": "n.",
+      "definition": "a view that a group generally agrees on",
+      "meaning": "共识，一致意见",
+      "examples": [
+        {
+          "english": "Has the class reached a consensus on the trip?",
+          "chinese": "全班对这次出游达成一致了吗？"
+        },
+        {
+          "english": "There’s no consensus on how much homework to set.",
+          "chinese": "对于该留多少作业，大家意见不一。"
+        }
+      ],
+      "collocations": [
+        "reach a consensus",
+        "build consensus"
+      ],
+      "level": "雅思 6–7",
+      "scene": "职场"
+    },
+    {
+      "word": "track",
+      "britishIPA": "/træk/",
+      "partOfSpeech": "v.",
+      "definition": "to follow how something changes over time",
+      "meaning": "跟踪，记录变化",
+      "examples": [
+        {
+          "english": "How do you track grocery spending?",
+          "chinese": "你怎么记录买菜的开销？"
+        },
+        {
+          "english": "We track attendance in a shared sheet.",
+          "chinese": "我们用共享表格记录出勤情况。"
+        }
+      ],
+      "collocations": [
+        "track changes",
+        "track expenses"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "numerator",
+      "britishIPA": "/ˈnjuːməreɪtə/",
+      "partOfSpeech": "n.",
+      "definition": "the number above the line in a fraction",
+      "meaning": "分子",
+      "examples": [
+        {
+          "english": "What’s the numerator in three fifths?",
+          "chinese": "五分之三的分子是多少？"
+        },
+        {
+          "english": "Multiply the numerator by two.",
+          "chinese": "把分子乘以二。"
+        }
+      ],
+      "collocations": [
+        "the numerator of a fraction"
+      ],
+      "level": "雅思 6–7",
+      "scene": "教学"
+    },
+    {
+      "word": "constructive",
+      "britishIPA": "/kənˈstrʌktɪv/",
+      "partOfSpeech": "adj.",
+      "definition": "giving useful ideas for improvement",
+      "meaning": "建设性的，有帮助的",
+      "examples": [
+        {
+          "english": "Keep your comments on each essay constructive.",
+          "chinese": "给每篇作文的评语都要有建设性。"
+        },
+        {
+          "english": "Can you give me constructive feedback on my lesson?",
+          "chinese": "能给我的课提些建设性的意见吗？"
+        }
+      ],
+      "collocations": [
+        "constructive feedback",
+        "constructive criticism"
+      ],
+      "level": "雅思 6–7",
+      "scene": "教学"
+    },
+    {
+      "word": "urgent",
+      "britishIPA": "/ˈɜːdʒənt/",
+      "partOfSpeech": "adj.",
+      "definition": "needing attention immediately",
+      "meaning": "紧急的，急需处理的",
+      "examples": [
+        {
+          "english": "Is the repair urgent, or can it wait until morning?",
+          "chinese": "这东西急着修吗，能等到明早吗？"
+        },
+        {
+          "english": "I’ve got an urgent call from a parent.",
+          "chinese": "有位家长打来一个紧急电话。"
+        }
+      ],
+      "collocations": [
+        "urgent request",
+        "urgent matter"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "capacity",
+      "britishIPA": "/kəˈpæsəti/",
+      "partOfSpeech": "n.",
+      "definition": "the largest number or amount something can hold",
+      "meaning": "容量，接纳能力",
+      "examples": [
+        {
+          "english": "What’s the capacity of the school hall?",
+          "chinese": "学校礼堂能容纳多少人？"
+        },
+        {
+          "english": "Our evening class is at full capacity.",
+          "chinese": "我们的晚班已经满员了。"
+        }
+      ],
+      "collocations": [
+        "at full capacity",
+        "seating capacity"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "refund",
+      "britishIPA": "/ˈriːfʌnd/",
+      "partOfSpeech": "n.",
+      "definition": "money returned after you have paid for something",
+      "meaning": "退款，退回的钱款",
+      "examples": [
+        {
+          "english": "Can I get a refund for this ticket?",
+          "chinese": "这张票能退款吗？"
+        },
+        {
+          "english": "The refund should arrive by Friday.",
+          "chinese": "退款应该周五前就能到账。"
+        }
+      ],
+      "collocations": [
+        "full refund",
+        "request a refund"
+      ],
+      "level": "四六级",
+      "scene": "生活"
+    },
+    {
+      "word": "consistent",
+      "britishIPA": "/kənˈsɪstənt/",
+      "partOfSpeech": "adj.",
+      "definition": "staying the same in different situations",
+      "meaning": "一致的，稳定的",
+      "examples": [
+        {
+          "english": "Keep the units consistent throughout your calculation.",
+          "chinese": "整个计算过程中单位要保持一致。"
+        },
+        {
+          "english": "Are your results consistent with the graph?",
+          "chinese": "你的结果和图像一致吗？"
+        }
+      ],
+      "collocations": [
+        "consistent with",
+        "consistent results"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    },
+    {
+      "word": "interpret",
+      "britishIPA": "/ɪnˈtɜːprɪt/",
+      "partOfSpeech": "v.",
+      "definition": "to explain what something means",
+      "meaning": "解读，解释",
+      "examples": [
+        {
+          "english": "How do you interpret this graph?",
+          "chinese": "你怎么看这张图？"
+        },
+        {
+          "english": "Can you interpret the class survey results?",
+          "chinese": "你能解读一下班级调查结果吗？"
+        }
+      ],
+      "collocations": [
+        "interpret data",
+        "interpret a graph"
+      ],
+      "level": "四六级",
+      "scene": "教学"
+    },
+    {
+      "word": "reschedule",
+      "britishIPA": "/ˌriːˈʃedjuːl/",
+      "partOfSpeech": "v.",
+      "definition": "to arrange a different time for an event",
+      "meaning": "另约时间，重新安排",
+      "examples": [
+        {
+          "english": "Could we reschedule our piano lesson?",
+          "chinese": "钢琴课能改个时间吗？"
+        },
+        {
+          "english": "We’ll need to reschedule the parent call.",
+          "chinese": "和家长的通话得另约时间了。"
+        }
+      ],
+      "collocations": [
+        "reschedule a meeting",
+        "reschedule a call"
+      ],
+      "level": "四六级",
+      "scene": "职场"
+    }
+  ]
+}
